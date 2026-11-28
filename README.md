@@ -16,4 +16,4 @@ MCA student at CHRIST University, Bengaluru, focused on **data engineering**: bu
 - **Smart Price Tracker** · **Hunger Green** · **Canteen Rush AI**
 
 ### 📫 Reach me
-[prajwalkt92@gmail.com](mailto:prajwalkt92@gmail.com) · [LinkedIn](YOUR-LINKEDIN-URL)
+[prajwalkt92@gmail.com](mailto:prajwalkt92@gmail.com) · [LinkedIn]([YOUR-LINKEDIN-URL](https://www.linkedin.com/in/prajwal-kt-718b64331/))
